@@ -2,6 +2,23 @@ apiVersion: v1
 entries:
   karakeep:
   - apiVersion: v2
+    appVersion: 0.36.0
+    created: "2026-12-06T03:15:40.449040651Z"
+    dependencies:
+    - name: common
+      repository: https://bjw-s-labs.github.io/helm-charts
+      version: 3.7.3
+    - name: meilisearch
+      repository: https://meilisearch.github.io/meilisearch-kubernetes
+      version: 0.41.0
+    description: A Helm chart for Karakeep
+    digest: b549ea56bb51cd173d793d72b926295b7868f0c2b0b1a4c77632b5614d300b3a
+    name: karakeep
+    type: application
+    urls:
+    - https://github.com/karakeep-app/helm-charts/releases/download/karakeep-0.36.0/karakeep-0.36.0.tgz
+    version: 0.36.0
+  - apiVersion: v2
     appVersion: 0.35.0
     created: "2026-11-22T21:23:04.28463625Z"
     dependencies:
@@ -171,4 +188,4 @@ entries:
     urls:
     - https://github.com/karakeep-app/helm-charts/releases/download/karakeep-0.25.0/karakeep-0.25.0.tgz
     version: 0.25.0
-generated: "2026-11-22T21:23:04.284665494Z"
+generated: "2026-12-06T03:15:40.449065358Z"
